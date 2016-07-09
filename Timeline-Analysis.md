@@ -1,0 +1,1 @@
+Timeline is written in CoffeeScript. The immediate question is whether to work with CoffeeScript, a subset of JavaScript, or to work with the compiler output. Should you prefer working with the JavaScript, create a name for the code that is output from the CoffeeScript compiler. 
